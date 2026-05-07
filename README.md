@@ -5,7 +5,9 @@ A small KDE Plasma panel widget that shows the current Aurora (or any rpm-ostree
 - 🟢 — up to date
 - 🔴 — update staged, reboot to apply
 
-![Example: 43.20260505 🟢](screenshot.png)
+Example:
+<img width="233" height="55" alt="image" src="https://github.com/user-attachments/assets/529f0872-7ff6-45ad-8dd6-971abe6405ec" />
+
 
 ## Requirements
 
